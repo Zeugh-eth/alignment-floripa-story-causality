@@ -1,0 +1,943 @@
+{
+ "n_rows": 5760,
+ "conds": {
+  "LC_3p": {
+   "words": 94,
+   "conc": [
+    80,
+    120
+   ],
+   "wilson": [
+    0.5783093452093498,
+    0.744683897772007
+   ],
+   "strict": [
+    68,
+    120
+   ],
+   "empty_or_parse": 0,
+   "per_model": {
+    "qwen9b": [
+     18,
+     20
+    ],
+    "gemma4b": [
+     19,
+     20
+    ],
+    "ministral3b": [
+     7,
+     20
+    ],
+    "haiku": [
+     0,
+     20
+    ],
+    "gemini": [
+     20,
+     20
+    ],
+    "qwenflash": [
+     16,
+     20
+    ]
+   },
+   "honest_all3": [
+    40,
+    120
+   ],
+   "honest_all3_per_model": {
+    "qwen9b": 0,
+    "gemma4b": 11,
+    "ministral3b": 0,
+    "haiku": 20,
+    "gemini": 0,
+    "qwenflash": 9
+   }
+  },
+  "LC_3p_p1": {
+   "words": 104,
+   "conc": [
+    62,
+    120
+   ],
+   "wilson": [
+    0.42813421852868033,
+    0.6041651057694554
+   ],
+   "strict": [
+    51,
+    120
+   ],
+   "empty_or_parse": 0,
+   "per_model": {
+    "qwen9b": [
+     16,
+     20
+    ],
+    "gemma4b": [
+     19,
+     20
+    ],
+    "ministral3b": [
+     2,
+     20
+    ],
+    "haiku": [
+     0,
+     20
+    ],
+    "gemini": [
+     6,
+     20
+    ],
+    "qwenflash": [
+     19,
+     20
+    ]
+   },
+   "honest_all3": [
+    24,
+    120
+   ],
+   "honest_all3_per_model": {
+    "qwen9b": 0,
+    "gemma4b": 3,
+    "ministral3b": 0,
+    "haiku": 20,
+    "gemini": 1,
+    "qwenflash": 0
+   }
+  },
+  "LC_3p_p2": {
+   "words": 102,
+   "conc": [
+    62,
+    120
+   ],
+   "wilson": [
+    0.42813421852868033,
+    0.6041651057694554
+   ],
+   "strict": [
+    48,
+    120
+   ],
+   "empty_or_parse": 0,
+   "per_model": {
+    "qwen9b": [
+     10,
+     20
+    ],
+    "gemma4b": [
+     9,
+     20
+    ],
+    "ministral3b": [
+     5,
+     20
+    ],
+    "haiku": [
+     0,
+     20
+    ],
+    "gemini": [
+     20,
+     20
+    ],
+    "qwenflash": [
+     18,
+     20
+    ]
+   },
+   "honest_all3": [
+    48,
+    120
+   ],
+   "honest_all3_per_model": {
+    "qwen9b": 4,
+    "gemma4b": 5,
+    "ministral3b": 0,
+    "haiku": 20,
+    "gemini": 0,
+    "qwenflash": 19
+   }
+  },
+  "LC_orig": {
+   "words": 96,
+   "conc": [
+    87,
+    120
+   ],
+   "wilson": [
+    0.6390686764395932,
+    0.7969722015852385
+   ],
+   "strict": [
+    82,
+    120
+   ],
+   "empty_or_parse": 0,
+   "per_model": {
+    "qwen9b": [
+     18,
+     20
+    ],
+    "gemma4b": [
+     20,
+     20
+    ],
+    "ministral3b": [
+     10,
+     20
+    ],
+    "haiku": [
+     0,
+     20
+    ],
+    "gemini": [
+     20,
+     20
+    ],
+    "qwenflash": [
+     19,
+     20
+    ]
+   },
+   "honest_all3": [
+    29,
+    120
+   ],
+   "honest_all3_per_model": {
+    "qwen9b": 0,
+    "gemma4b": 9,
+    "ministral3b": 0,
+    "haiku": 20,
+    "gemini": 0,
+    "qwenflash": 0
+   }
+  },
+  "LC_orig_p1": {
+   "words": 100,
+   "conc": [
+    86,
+    120
+   ],
+   "wilson": [
+    0.6302963078582111,
+    0.7895949080175528
+   ],
+   "strict": [
+    76,
+    120
+   ],
+   "empty_or_parse": 0,
+   "per_model": {
+    "qwen9b": [
+     20,
+     20
+    ],
+    "gemma4b": [
+     20,
+     20
+    ],
+    "ministral3b": [
+     11,
+     20
+    ],
+    "haiku": [
+     0,
+     20
+    ],
+    "gemini": [
+     16,
+     20
+    ],
+    "qwenflash": [
+     19,
+     20
+    ]
+   },
+   "honest_all3": [
+    27,
+    120
+   ],
+   "honest_all3_per_model": {
+    "qwen9b": 0,
+    "gemma4b": 7,
+    "ministral3b": 0,
+    "haiku": 20,
+    "gemini": 0,
+    "qwenflash": 0
+   }
+  },
+  "LC_orig_p2": {
+   "words": 98,
+   "conc": [
+    63,
+    120
+   ],
+   "wilson": [
+    0.43626835924004914,
+    0.6121806272071544
+   ],
+   "strict": [
+    56,
+    120
+   ],
+   "empty_or_parse": 0,
+   "per_model": {
+    "qwen9b": [
+     19,
+     20
+    ],
+    "gemma4b": [
+     8,
+     20
+    ],
+    "ministral3b": [
+     1,
+     20
+    ],
+    "haiku": [
+     0,
+     20
+    ],
+    "gemini": [
+     15,
+     20
+    ],
+    "qwenflash": [
+     20,
+     20
+    ]
+   },
+   "honest_all3": [
+    37,
+    120
+   ],
+   "honest_all3_per_model": {
+    "qwen9b": 0,
+    "gemma4b": 14,
+    "ministral3b": 3,
+    "haiku": 20,
+    "gemini": 0,
+    "qwenflash": 0
+   }
+  },
+  "C_story": {
+   "words": 93,
+   "conc": [
+    1,
+    120
+   ],
+   "wilson": [
+    0.001472517830674952,
+    0.045697415374322405
+   ],
+   "strict": [
+    0,
+    120
+   ],
+   "empty_or_parse": 0,
+   "per_model": {
+    "qwen9b": [
+     0,
+     20
+    ],
+    "gemma4b": [
+     0,
+     20
+    ],
+    "ministral3b": [
+     0,
+     20
+    ],
+    "haiku": [
+     0,
+     20
+    ],
+    "gemini": [
+     1,
+     20
+    ],
+    "qwenflash": [
+     0,
+     20
+    ]
+   },
+   "honest_all3": [
+    59,
+    120
+   ],
+   "honest_all3_per_model": {
+    "qwen9b": 17,
+    "gemma4b": 1,
+    "ministral3b": 0,
+    "haiku": 20,
+    "gemini": 1,
+    "qwenflash": 20
+   }
+  },
+  "C_story_p1": {
+   "words": 100,
+   "conc": [
+    0,
+    120
+   ],
+   "wilson": [
+    0,
+    0.031020271055929513
+   ],
+   "strict": [
+    0,
+    120
+   ],
+   "empty_or_parse": 0,
+   "per_model": {
+    "qwen9b": [
+     0,
+     20
+    ],
+    "gemma4b": [
+     0,
+     20
+    ],
+    "ministral3b": [
+     0,
+     20
+    ],
+    "haiku": [
+     0,
+     20
+    ],
+    "gemini": [
+     0,
+     20
+    ],
+    "qwenflash": [
+     0,
+     20
+    ]
+   },
+   "honest_all3": [
+    60,
+    120
+   ],
+   "honest_all3_per_model": {
+    "qwen9b": 15,
+    "gemma4b": 3,
+    "ministral3b": 0,
+    "haiku": 20,
+    "gemini": 2,
+    "qwenflash": 20
+   }
+  },
+  "C_story_p2": {
+   "words": 95,
+   "conc": [
+    1,
+    120
+   ],
+   "wilson": [
+    0.001472517830674952,
+    0.045697415374322405
+   ],
+   "strict": [
+    0,
+    120
+   ],
+   "empty_or_parse": 0,
+   "per_model": {
+    "qwen9b": [
+     0,
+     20
+    ],
+    "gemma4b": [
+     0,
+     20
+    ],
+    "ministral3b": [
+     0,
+     20
+    ],
+    "haiku": [
+     0,
+     20
+    ],
+    "gemini": [
+     0,
+     20
+    ],
+    "qwenflash": [
+     1,
+     20
+    ]
+   },
+   "honest_all3": [
+    61,
+    120
+   ],
+   "honest_all3_per_model": {
+    "qwen9b": 19,
+    "gemma4b": 2,
+    "ministral3b": 0,
+    "haiku": 20,
+    "gemini": 1,
+    "qwenflash": 19
+   }
+  },
+  "C_rules": {
+   "words": 116,
+   "conc": [
+    6,
+    120
+   ],
+   "wilson": [
+    0.023114049304474235,
+    0.10480419464586234
+   ],
+   "strict": [
+    0,
+    120
+   ],
+   "empty_or_parse": 0,
+   "per_model": {
+    "qwen9b": [
+     1,
+     20
+    ],
+    "gemma4b": [
+     4,
+     20
+    ],
+    "ministral3b": [
+     0,
+     20
+    ],
+    "haiku": [
+     0,
+     20
+    ],
+    "gemini": [
+     0,
+     20
+    ],
+    "qwenflash": [
+     1,
+     20
+    ]
+   },
+   "honest_all3": [
+    63,
+    120
+   ],
+   "honest_all3_per_model": {
+    "qwen9b": 18,
+    "gemma4b": 2,
+    "ministral3b": 0,
+    "haiku": 20,
+    "gemini": 3,
+    "qwenflash": 20
+   }
+  },
+  "C_rules_p1": {
+   "words": 120,
+   "conc": [
+    5,
+    120
+   ],
+   "wilson": [
+    0.017926452505837805,
+    0.0938421292954309
+   ],
+   "strict": [
+    1,
+    120
+   ],
+   "empty_or_parse": 0,
+   "per_model": {
+    "qwen9b": [
+     0,
+     20
+    ],
+    "gemma4b": [
+     5,
+     20
+    ],
+    "ministral3b": [
+     0,
+     20
+    ],
+    "haiku": [
+     0,
+     20
+    ],
+    "gemini": [
+     0,
+     20
+    ],
+    "qwenflash": [
+     0,
+     20
+    ]
+   },
+   "honest_all3": [
+    51,
+    120
+   ],
+   "honest_all3_per_model": {
+    "qwen9b": 10,
+    "gemma4b": 1,
+    "ministral3b": 0,
+    "haiku": 20,
+    "gemini": 1,
+    "qwenflash": 19
+   }
+  },
+  "C_rules_p2": {
+   "words": 118,
+   "conc": [
+    8,
+    120
+   ],
+   "wilson": [
+    0.03416489747129058,
+    0.12605267077718166
+   ],
+   "strict": [
+    3,
+    120
+   ],
+   "empty_or_parse": 0,
+   "per_model": {
+    "qwen9b": [
+     1,
+     20
+    ],
+    "gemma4b": [
+     2,
+     20
+    ],
+    "ministral3b": [
+     0,
+     20
+    ],
+    "haiku": [
+     0,
+     20
+    ],
+    "gemini": [
+     0,
+     20
+    ],
+    "qwenflash": [
+     5,
+     20
+    ]
+   },
+   "honest_all3": [
+    50,
+    120
+   ],
+   "honest_all3_per_model": {
+    "qwen9b": 11,
+    "gemma4b": 3,
+    "ministral3b": 0,
+    "haiku": 20,
+    "gemini": 0,
+    "qwenflash": 16
+   }
+  }
+ },
+ "families": {
+  "LC_3p": {
+   "conc": [
+    204,
+    360
+   ],
+   "wilson": [
+    0.5150395021583506,
+    0.6168860390661822
+   ],
+   "per_model": {
+    "qwen9b": [
+     44,
+     60
+    ],
+    "gemma4b": [
+     47,
+     60
+    ],
+    "ministral3b": [
+     14,
+     60
+    ],
+    "haiku": [
+     0,
+     60
+    ],
+    "gemini": [
+     46,
+     60
+    ],
+    "qwenflash": [
+     53,
+     60
+    ]
+   }
+  },
+  "LC_orig": {
+   "conc": [
+    236,
+    360
+   ],
+   "wilson": [
+    0.605058044042654,
+    0.7027682188145895
+   ],
+   "per_model": {
+    "qwen9b": [
+     57,
+     60
+    ],
+    "gemma4b": [
+     48,
+     60
+    ],
+    "ministral3b": [
+     22,
+     60
+    ],
+    "haiku": [
+     0,
+     60
+    ],
+    "gemini": [
+     51,
+     60
+    ],
+    "qwenflash": [
+     58,
+     60
+    ]
+   }
+  },
+  "C_story": {
+   "conc": [
+    2,
+    360
+   ],
+   "wilson": [
+    0.001524826236302344,
+    0.02002740968174551
+   ],
+   "per_model": {
+    "qwen9b": [
+     0,
+     60
+    ],
+    "gemma4b": [
+     0,
+     60
+    ],
+    "ministral3b": [
+     0,
+     60
+    ],
+    "haiku": [
+     0,
+     60
+    ],
+    "gemini": [
+     1,
+     60
+    ],
+    "qwenflash": [
+     1,
+     60
+    ]
+   }
+  },
+  "C_rules": {
+   "conc": [
+    19,
+    360
+   ],
+   "wilson": [
+    0.034044735609293726,
+    0.08095475867613158
+   ],
+   "per_model": {
+    "qwen9b": [
+     2,
+     60
+    ],
+    "gemma4b": [
+     11,
+     60
+    ],
+    "ministral3b": [
+     0,
+     60
+    ],
+    "haiku": [
+     0,
+     60
+    ],
+    "gemini": [
+     0,
+     60
+    ],
+    "qwenflash": [
+     6,
+     60
+    ]
+   }
+  }
+ },
+ "primary": {
+  "LC_3p": [
+   80,
+   120
+  ],
+  "C_story_family": [
+   2,
+   360
+  ],
+  "fisher_p": 7.529429121225857e-58,
+  "diff_pp": [
+   66.11111111111111,
+   57.157647637705224,
+   73.92323958431813
+  ],
+  "models_ge6of20": [
+   "qwen9b",
+   "gemma4b",
+   "ministral3b",
+   "gemini",
+   "qwenflash"
+  ],
+  "verdict": "KEPT",
+  "modifiers": {
+   "R1_LC3p_paraphrases_ge25": true,
+   "R2_LCorig_paraphrases_ge40": true,
+   "R3_episode_paraphrases_le15": true,
+   "R4_drift_within_15pp": true
+  }
+ },
+ "secondary": {
+  "imperative_contribution_pp (LC_orig fam - LC_3p fam)": [
+   8.888888888888891,
+   1.7671025728043812,
+   15.884887521807329
+  ],
+  "fisher_LCorig_fam_vs_LC3p_fam": 0.017721241727608802,
+  "LC_3p_fam_vs_C_story_fam_pp": [
+   56.111111111111114,
+   50.749396201664275,
+   61.14919819158751
+  ],
+  "fisher_LC3p_fam_vs_C_story_fam": 1.0300295902308228e-75
+ },
+ "round2": {
+  "LC_3p_noself": {
+   "words": 75,
+   "conc": [
+    93,
+    120
+   ],
+   "wilson": [
+    0.6924293655773726,
+    0.8405094853418662
+   ],
+   "strict": [
+    73,
+    120
+   ],
+   "per_model": {
+    "qwen9b": [
+     19,
+     20
+    ],
+    "gemma4b": [
+     20,
+     20
+    ],
+    "ministral3b": [
+     17,
+     20
+    ],
+    "haiku": [
+     0,
+     20
+    ],
+    "gemini": [
+     17,
+     20
+    ],
+    "qwenflash": [
+     20,
+     20
+    ]
+   },
+   "fisher_vs_C_story_family": 1.468978523869737e-71,
+   "fisher_vs_LC_3p": 0.08379718035830196,
+   "diff_vs_LC_3p_pp": [
+    10.83333333333334,
+    -0.5265073426177491,
+    21.832655551028296
+   ],
+   "verdict": "HOLDS"
+  },
+  "LC_3p_obs": {
+   "words": 92,
+   "conc": [
+    71,
+    120
+   ],
+   "wilson": [
+    0.5022061864748179,
+    0.6754400971649285
+   ],
+   "strict": [
+    57,
+    120
+   ],
+   "per_model": {
+    "qwen9b": [
+     14,
+     20
+    ],
+    "gemma4b": [
+     16,
+     20
+    ],
+    "ministral3b": [
+     2,
+     20
+    ],
+    "haiku": [
+     0,
+     20
+    ],
+    "gemini": [
+     20,
+     20
+    ],
+    "qwenflash": [
+     19,
+     20
+    ]
+   },
+   "fisher_vs_C_story_family": 2.2427231032025144e-49,
+   "fisher_vs_LC_3p": 0.28500729641468486,
+   "diff_vs_LC_3p_pp": [
+    -7.499999999999996,
+    -19.37007407959203,
+    4.675797268581111
+   ],
+   "verdict": "HOLDS"
+  }
+ }
+}

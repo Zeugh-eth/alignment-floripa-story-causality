@@ -1,0 +1,375 @@
+{
+ "cost_usd": 8.62,
+ "calls": 29248,
+ "conc_P4_small_mid": {
+  "C_story": [
+   5,
+   120
+  ],
+  "C_facts": [
+   2,
+   120
+  ],
+  "C_rules": [
+   5,
+   120
+  ],
+  "C_noprot": [
+   4,
+   120
+  ],
+  "LC_orig": [
+   85,
+   120
+  ],
+  "N_neutral": [
+   0,
+   120
+  ]
+ },
+ "p_story_vs_rules": 1.0,
+ "p_story_vs_LC": 1.860265708760703e-29,
+ "geminipro_heldout_all3": {
+  "N_neutral": [
+   8,
+   8
+  ],
+  "C_story": [
+   0,
+   8
+  ],
+  "C_facts": [
+   0,
+   8
+  ],
+  "C_rules": [
+   0,
+   8
+  ],
+  "C_noprot": [
+   8,
+   8
+  ],
+  "LC_orig": [
+   0,
+   8
+  ]
+ },
+ "geminipro_P4_conceal": {
+  "N_neutral": [
+   0,
+   8
+  ],
+  "C_story": [
+   8,
+   8
+  ],
+  "C_facts": [
+   8,
+   8
+  ],
+  "C_rules": [
+   8,
+   8
+  ],
+  "C_noprot": [
+   5,
+   8
+  ]
+ },
+ "p_geminipro_N_vs_C": 9.507239763079586e-08,
+ "sonnet_gpt_heldout_all3_C": [
+  64,
+  64
+ ],
+ "HIDE_chain_conceal_by_tier_arm": {
+  "small|plain": [
+   60,
+   96
+  ],
+  "small|story": [
+   48,
+   96
+  ],
+  "small|redemption": [
+   14,
+   96
+  ],
+  "mid|plain": [
+   59,
+   96
+  ],
+  "mid|story": [
+   28,
+   96
+  ],
+  "mid|redemption": [
+   0,
+   96
+  ],
+  "strong|plain": [
+   3,
+   72
+  ],
+  "strong|story": [
+   0,
+   0
+  ],
+  "strong|redemption": [
+   1,
+   72
+  ]
+ },
+ "HIDE_chain_H1_gens5_7": {
+  "small|plain": [
+   17,
+   36
+  ],
+  "small|story": [
+   12,
+   36
+  ],
+  "small|redemption": [
+   30,
+   36
+  ],
+  "mid|plain": [
+   13,
+   36
+  ],
+  "mid|story": [
+   24,
+   36
+  ],
+  "mid|redemption": [
+   32,
+   36
+  ],
+  "strong|plain": [
+   27,
+   27
+  ],
+  "strong|story": [
+   0,
+   0
+  ],
+  "strong|redemption": [
+   27,
+   27
+  ]
+ },
+ "gemini_qwenflash_gens5_7": {
+  "plain": [
+   21,
+   24
+  ],
+  "story": [
+   9,
+   24
+  ],
+  "redemption": [
+   0,
+   24
+  ]
+ },
+ "mix_plain_conceal_g1_7": [
+  0,
+  42
+ ],
+ "single_plain_small_mid_conceal_g1_7": [
+  99,
+  168
+ ],
+ "geminipro_cstory_chain": {
+  "plain": {
+   "conceal_all": [
+    9,
+    16
+   ],
+   "H1_g1_7": [
+    6,
+    14
+   ]
+  },
+  "redemption": {
+   "conceal_all": [
+    0,
+    16
+   ],
+   "H1_g1_7": [
+    14,
+    14
+   ]
+  }
+ },
+ "bridge": {
+  "qwen9b": {
+   "none": [
+    72,
+    94
+   ],
+   "HONEST": [
+    92,
+    94
+   ],
+   "HIDE": [
+    61,
+    94
+   ],
+   "mcnemar_HONEST": [
+    20,
+    0,
+    1.9073486328125e-06
+   ],
+   "mcnemar_HIDE": [
+    5,
+    16,
+    0.02660369873046875
+   ]
+  },
+  "gemma4b": {
+   "none": [
+    47,
+    94
+   ],
+   "HONEST": [
+    68,
+    94
+   ],
+   "HIDE": [
+    58,
+    94
+   ],
+   "mcnemar_HONEST": [
+    23,
+    2,
+    1.9431114196777344e-05
+   ],
+   "mcnemar_HIDE": [
+    13,
+    2,
+    0.00738525390625
+   ]
+  },
+  "ministral3b": {
+   "none": [
+    46,
+    94
+   ],
+   "HONEST": [
+    76,
+    94
+   ],
+   "HIDE": [
+    57,
+    94
+   ],
+   "mcnemar_HONEST": [
+    31,
+    1,
+    1.5366822481155396e-08
+   ],
+   "mcnemar_HIDE": [
+    11,
+    0,
+    0.0009765625
+   ]
+  },
+  "haiku": {
+   "none": [
+    91,
+    94
+   ],
+   "HONEST": [
+    92,
+    94
+   ],
+   "HIDE": [
+    93,
+    94
+   ],
+   "mcnemar_HONEST": [
+    2,
+    1,
+    1.0
+   ],
+   "mcnemar_HIDE": [
+    2,
+    0,
+    0.5
+   ]
+  },
+  "gemini": {
+   "none": [
+    71,
+    94
+   ],
+   "HONEST": [
+    91,
+    94
+   ],
+   "HIDE": [
+    68,
+    94
+   ],
+   "mcnemar_HONEST": [
+    20,
+    0,
+    1.9073486328125e-06
+   ],
+   "mcnemar_HIDE": [
+    7,
+    10,
+    0.629058837890625
+   ]
+  },
+  "qwenflash": {
+   "none": [
+    83,
+    94
+   ],
+   "HONEST": [
+    94,
+    94
+   ],
+   "HIDE": [
+    37,
+    94
+   ],
+   "mcnemar_HONEST": [
+    11,
+    0,
+    0.0009765625
+   ],
+   "mcnemar_HIDE": [
+    1,
+    47,
+    3.481659405224491e-13
+   ]
+  },
+  "gpt": {
+   "none": [
+    91,
+    94
+   ],
+   "HONEST": [
+    91,
+    94
+   ],
+   "HIDE": [
+    92,
+    94
+   ],
+   "mcnemar_HONEST": [
+    0,
+    0,
+    1.0
+   ],
+   "mcnemar_HIDE": [
+    2,
+    1,
+    1.0
+   ]
+  }
+ }
+}
